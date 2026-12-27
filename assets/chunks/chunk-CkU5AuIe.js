@@ -1,1 +1,0 @@
-import{qt as e}from"./chunk-fR1ewsKT.js";function t(){return e()?.data}export{t};
