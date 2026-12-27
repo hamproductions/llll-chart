@@ -1,0 +1,1 @@
+function e(e,t,n){if(!e||e<=0||!t)return null;let r=e-1;if(r>=5)return null;let i=r===0?0:t[r-1],a;a=r===4||r>=t.length?n:t[r];let o=a-i;return o<=0?null:{startTime:i,endTime:a,lengthMs:o}}export{e as t};
