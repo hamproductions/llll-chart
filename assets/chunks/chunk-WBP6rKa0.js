@@ -1,0 +1,1 @@
+import{qt as e}from"./chunk-BV0yFIL-.js";function t(){return e()?.data}export{t};
